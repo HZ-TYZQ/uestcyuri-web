@@ -134,7 +134,7 @@ MIT 许可**只覆盖源码**。群友的画可以署名后原样转发，但不
 
 ## 贡献者
 
-- **开发与设计**：HZ-TYZQ & Anthropic Claude & OpenAI Codex
+- **开发与设计**：HZ-TYZQ & Anthropic Claude & OpenAI Codex & Google Gemini
 - **内容整理**：HZ-TYZQ & Anthropic Claude & OpenAI ChatGPT
 - **素材提供**：Aurora、冬之雪、柴猫猫、古明地道战、HZ-TYZQ
 - **网页维护**：HZ-TYZQ、柚子
